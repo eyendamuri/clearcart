@@ -1,0 +1,7 @@
+.DS_Store
+*.tmp.*
+App/ClearCart.xcodeproj/
+Engine/.build/
+DerivedData/
+__pycache__/
+*.pyc

@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "ClearCart flags ingredients that mainstream nutrition science and food-safety bodies associate with health risks, and explains why. It is informational, not medical advice, and does not rate the overall healthiness of a product. Whole foods and dose matter; a single flagged ingredient does not make a food 'bad'.",
+  "notes_on_scope": "We deliberately do NOT flag ingredients that lack scientific consensus of harm (e.g., MSG, most seed/vegetable oils, 'natural flavors', carrageenan, citric acid, lecithin). Flagging those would be fad-driven, not evidence-based.",
+  "categories": [
+    {
+      "id": "added_sugar",
+      "display": "Added sugars",
+      "severity": "high",
+      "concern": "excess calories, weight gain, type 2 diabetes, dental caries",
+      "keywords": ["sugar", "sucrose", "high fructose corn syrup", "hfcs", "glucose-fructose syrup", "corn syrup", "cane sugar", "cane juice", "evaporated cane juice", "dextrose", "fructose", "maltose", "invert sugar", "molasses", "agave", "agave nectar", "rice syrup", "brown rice syrup", "barley malt", "fruit juice concentrate", "maltodextrin"],
+      "reasoning": "Added sugars supply quickly absorbed calories with essentially no vitamins, minerals, or fiber. The World Health Organization recommends keeping free sugars below 10% of daily energy (and suggests under 5% for extra benefit), because higher intake is consistently linked to weight gain, type 2 diabetes, and tooth decay.",
+      "sources": ["WHO, Guideline: Sugars intake for adults and children (2015)", "Dietary Guidelines for Americans 2020-2025 (limit added sugars to <10% of calories)"]
+    },
+    {
+      "id": "trans_fat",
+      "display": "Artificial trans fat",
+      "severity": "high",
+      "concern": "raises LDL, lowers HDL, cardiovascular disease",
+      "keywords": ["partially hydrogenated", "partially hydrogenated oil", "hydrogenated oil", "hydrogenated vegetable oil", "hydrogenated palm oil", "shortening"],
+      "reasoning": "Partially hydrogenated oils are the main source of industrial trans fat, which raises LDL ('bad') cholesterol while lowering HDL ('good') cholesterol and is strongly tied to heart disease. The WHO called for their global elimination, and the FDA removed their 'generally recognized as safe' status; note that products under 0.5 g per serving may still list 'partially hydrogenated' while labeling 0 g trans fat.",
+      "sources": ["WHO REPLACE action package to eliminate industrial trans fat (2018)", "US FDA final determination on partially hydrogenated oils (2015/2018)"]
+    },
+    {
+      "id": "nitrite_nitrate",
+      "display": "Nitrites / nitrates (curing agents)",
+      "severity": "high",
+      "concern": "processed-meat carcinogen (colorectal cancer)",
+      "keywords": ["sodium nitrite", "sodium nitrate", "potassium nitrite", "potassium nitrate", "curing salt"],
+      "reasoning": "Sodium nitrite and nitrate are used to cure and preserve processed meats, where they can form nitrosamines. The WHO's cancer agency (IARC) classifies processed meat as a Group 1 carcinogen, with evidence linking regular consumption to colorectal cancer.",
+      "sources": ["IARC Monographs Vol. 114: Red and processed meat (2015/2018), processed meat = Group 1"]
+    },
+    {
+      "id": "potassium_bromate",
+      "display": "Potassium bromate",
+      "severity": "high",
+      "concern": "possible human carcinogen; banned in many countries",
+      "keywords": ["potassium bromate", "bromated flour", "bromate"],
+      "reasoning": "Potassium bromate is a flour 'improver' that IARC classifies as possibly carcinogenic to humans (Group 2B) based on animal studies. It is banned as a food additive in the European Union, United Kingdom, Canada, Brazil, and elsewhere, and California requires a cancer warning.",
+      "sources": ["IARC Monographs Vol. 40 (potassium bromate, Group 2B)", "Banned in EU/UK/Canada; California Prop 65 listing"]
+    },
+    {
+      "id": "artificial_dye",
+      "display": "Synthetic color additives",
+      "severity": "moderate",
+      "concern": "hyperactivity in children; some dyes restricted abroad",
+      "keywords": ["red 40", "allura red", "yellow 5", "tartrazine", "yellow 6", "sunset yellow", "blue 1", "brilliant blue", "blue 2", "green 3", "red 3", "erythrosine", "titanium dioxide", "fd&c", "artificial color"],
+      "reasoning": "Synthetic dyes such as Red 40, Yellow 5, and Yellow 6 have been associated with increased hyperactivity in some children (the 'Southampton' findings), and the EU requires a warning label on foods containing them. Titanium dioxide (a whitener) was banned as a food additive in the EU in 2022 over genotoxicity concerns, and the FDA revoked authorization for Red 3 in 2025.",
+      "sources": ["McCann et al., The Lancet (2007), food dyes and hyperactivity", "EFSA 2021 opinion on titanium dioxide (E171); EU ban 2022", "US FDA revocation of FD&C Red No. 3 (2025)"]
+    },
+    {
+      "id": "artificial_sweetener",
+      "display": "Non-sugar sweeteners",
+      "severity": "moderate",
+      "concern": "not advised for weight control; aspartame classed 2B",
+      "keywords": ["aspartame", "sucralose", "acesulfame", "acesulfame potassium", "ace-k", "saccharin", "neotame", "advantame"],
+      "reasoning": "In 2023 the WHO advised against using non-sugar sweeteners for weight control, citing no long-term benefit and possible associations with type 2 diabetes and cardiovascular disease. That year IARC also classified aspartame as possibly carcinogenic to humans (Group 2B), while noting acceptable intake levels.",
+      "sources": ["WHO guideline on non-sugar sweeteners (2023)", "IARC/JECFA assessment of aspartame (2023, Group 2B)"]
+    },
+    {
+      "id": "phenolic_preservative",
+      "display": "BHA / BHT / TBHQ preservatives",
+      "severity": "moderate",
+      "concern": "BHA anticipated human carcinogen (animal data)",
+      "keywords": ["bha", "butylated hydroxyanisole", "bht", "butylated hydroxytoluene", "tbhq", "tert-butylhydroquinone", "tertiary butylhydroquinone", "propyl gallate"],
+      "reasoning": "BHA, BHT, and TBHQ are synthetic antioxidants added to keep fats from going rancid. The US National Toxicology Program lists BHA as 'reasonably anticipated to be a human carcinogen' based on animal studies, and these additives are more tightly restricted in the EU and Japan.",
+      "sources": ["NTP Report on Carcinogens: butylated hydroxyanisole (BHA)", "EFSA re-evaluations of BHA (E320) and BHT (E321)"]
+    },
+    {
+      "id": "palm_saturated_fat",
+      "display": "Palm oil (high saturated fat)",
+      "severity": "moderate",
+      "concern": "saturated fat raises LDL cholesterol",
+      "keywords": ["palm oil", "palm kernel oil", "palm fat", "palm olein"],
+      "reasoning": "Palm and palm kernel oil are very high in saturated fat. The American Heart Association recommends limiting saturated fat because it raises LDL cholesterol, a driver of cardiovascular disease, and advises replacing it with unsaturated fats.",
+      "sources": ["AHA Presidential Advisory: Dietary Fats and Cardiovascular Disease (2017)", "WHO Guideline: Saturated fatty acid intake (2023)"]
+    },
+    {
+      "id": "excess_sodium",
+      "display": "Salt / sodium",
+      "severity": "moderate",
+      "concern": "high intake raises blood pressure",
+      "keywords": ["salt", "sodium chloride", "sea salt"],
+      "reasoning": "Most people eat far more sodium than they need, and high intake raises blood pressure, a leading risk factor for heart disease and stroke. The WHO recommends less than 5 g of salt (about 2 g of sodium) per day; packaged and processed foods are the main source. A little salt is fine; the concern is the cumulative total across the day.",
+      "sources": ["WHO Guideline: Sodium intake for adults and children (2012, updated 2023)"]
+    },
+    {
+      "id": "refined_grain",
+      "display": "Refined grains",
+      "severity": "low",
+      "concern": "fiber/nutrients removed; higher glycemic response",
+      "keywords": ["enriched flour", "enriched wheat flour", "white flour", "refined flour", "bleached flour", "wheat flour"],
+      "reasoning": "Refined (white) flour has had the bran and germ removed, stripping most fiber and many nutrients; 'enriched' adds a few back but not the fiber. Diets built on refined grains produce a higher blood-sugar response than whole grains, so choosing whole-grain versions is generally preferable.",
+      "sources": ["Dietary Guidelines for Americans 2020-2025 (make at least half of grains whole)"]
+    }
+  ]
+}
